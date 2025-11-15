@@ -102,26 +102,3 @@ Always consult with qualified professionals for your specific situation.
 Found this helpful? Have questions? Feel free to open an issue or discussion!
 
 ---
-
-*Building this in public to help others navigate PCI scoping in hybrid environments. Star ⭐ if this helps you!*
-```
-
-## Quick Next Steps:
-
-1. **Copy this into your README.md** - Replace what you have
-
-2. **Create folder structure:**
-```
-   /templates
-   /diagrams
-   /guides
-   /examples
-   /questions
-```
-
-3. **First file to create:** `/templates/scoping-inventory.md`
-   - I can help you create this next!
-
-4. **Commit message:** 
-```
-   "Initial README - PCI scoping guide for hybrid environments"
